@@ -6,7 +6,12 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  {% seo %}
+  {% if page.url == "/" %}
+    <title>Obscure Product Knowledge | Repair Guides &amp; Technical Archive</title>
+    {% seo title=false %}
+  {% else %}
+    {% seo %}
+  {% endif %}
 
 {% if page.breadcrumbs %}
 
@@ -20,13 +25,18 @@
       "position": 1,
       "name": "Obscure Product Knowledge Archive",
       "item": "{{ site.url }}/"
-    }{% for crumb in page.breadcrumbs %},
+    }{% assign position = 1 %}
+    {% for crumb in page.breadcrumbs %}
+    {% if crumb.url or forloop.last %}
+    {% assign position = position | plus: 1 %},
     {
       "@type": "ListItem",
-      "position": {{ forloop.index | plus: 1 }},
+      "position": {{ position }},
       "name": {{ crumb.name | jsonify }},
       "item": "{{ site.url }}{% if forloop.last %}{{ page.url }}{% else %}{{ crumb.url }}{% endif %}"
-    }{% endfor %}
+    }
+    {% endif %}
+    {% endfor %}
   ]
 }
 </script>

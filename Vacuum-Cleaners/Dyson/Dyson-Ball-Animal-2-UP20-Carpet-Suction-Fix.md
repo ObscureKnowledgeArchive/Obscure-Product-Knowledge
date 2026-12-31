@@ -77,8 +77,8 @@ Reducing the quality of this seal slightly can substantially reduce the force re
 
 ## Tested Modification
 
-A zip tie was installed as a physical stop/spacer around both of the upright silver tabs that are are located on the far ends of the soleplate mechanism of the cleaner head.  The tabs are located on the back of the soleplate and face the ball mechanism.  
-The zip tie is applied above the top most plate of the soleplate around the silver tabs.  There is a notch at the top of the tab that will retain the zip tie once it is applied around the tab and the excess is trimmed off. 
+A zip tie was installed as a physical stop/spacer around both of the upright silver tabs that are located on the far ends of the soleplate mechanism of the cleaner head.  The tabs are located on the back of the soleplate and face the ball mechanism.  
+The zip tie is applied above the topmost plate of the soleplate around the silver tabs.  There is a notch at the top of the tab that will retain the zip tie once it is applied around the tab and the excess is trimmed off. 
 
 The purpose of the zip tie is NOT to secure components together.
 
