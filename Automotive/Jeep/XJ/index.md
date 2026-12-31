@@ -23,6 +23,12 @@ A documented intermittent no-start condition in a Jeep Cherokee XJ equipped with
 
 [Jeep Cherokee XJ AW4 No-Start — Neutral Safety Switch Sticky Grease Repair](/automotive/jeep/xj/aw4-neutral-safety-switch-sticky-grease-no-start/)
 
+#### Chrysler 8.25 Rear Axle — Dana 35 Replacement and Upgrade
+
+A direct-fit rear axle upgrade using a 1997–2001 Jeep Cherokee XJ donor, with ten years of firsthand operation on 31-inch tires, 4.11 gearing and a Powertrax locker, plus a successful ZJ rear disc brake conversion.
+
+[Jeep Cherokee XJ — Dana 35 to Chrysler 8.25 Rear Axle Swap and Upgrade](/automotive/jeep/xj/chrysler-825-axle-swap/)
+
 ## About These Repair Records
 
 Entries in this archive are based primarily on firsthand repair work and physical testing. A documented repair should not be interpreted to mean that every vehicle exhibiting the same symptom has the same underlying fault.

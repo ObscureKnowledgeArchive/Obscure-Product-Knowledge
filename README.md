@@ -40,6 +40,11 @@ A public reference library for obscure, difficult-to-find information about cons
   - Cause found: aged sticky grease inside the AW4 neutral safety switch
   - Verified repair: clean the switch and relubricate with dielectric grease or white lithium grease
 
+- [Jeep Cherokee XJ — Dana 35 to Chrysler 8.25 Rear Axle Swap and Upgrade](https://obscureproductknowledge.com/automotive/jeep/xj/chrysler-825-axle-swap/)
+  - 1997–2001 XJ 29-spline donor axle, compatibility and aftermarket upgrades
+  - Ten years of firsthand operation with 31-inch tires, 4.11 gears and a Powertrax locker
+  - Successful rear disc brake conversion using factory Jeep Grand Cherokee ZJ parts
+
 ### Home Systems
 
 Verified repair information, troubleshooting findings, parts information, and firsthand technical observations for residential mechanical systems and equipment.
