@@ -128,6 +128,25 @@ For Jeep Cherokee XJ owners running moderately oversized tires who want a strong
 
 Its factory mounting compatibility, aftermarket support and demonstrated long-term durability make it a practical alternative to more expensive and complicated axle conversions.
 
+## Search and Troubleshooting Terms
+
+Relevant terms for this axle conversion and upgrade include:
+
+- Jeep Cherokee XJ Dana 35 to Chrysler 8.25 axle swap
+- Jeep XJ Dana 35 rear differential replacement
+- Jeep XJ rear end upgrade / bolt-in rear axle swap
+- Chrysler 8.25 / Chrysler 8¼ / Corporate 8.25 (C8.25) rear axle
+- 1997–2001 Jeep XJ 29-spline rear axle donor
+- 1996 Jeep XJ 27-spline vs. 29-spline axle identification
+- Chrysler 8.25 27-to-29-spline conversion
+- Dana 35 to Chrysler 8.25 driveshaft and U-bolt compatibility
+- Jeep XJ rear axle swap ABS compatibility
+- Chrysler 8.25 Powertrax lunchbox locker and 4.10/4.11 gears
+- Chrysler 8.25 axle durability with 31-inch tires
+- Jeep XJ Chrysler 8.25 rear disc brake conversion
+- ZJ Grand Cherokee rear disc brakes on XJ Chrysler 8.25
+- KJ Liberty rear disc brake swap into Jeep Cherokee XJ
+
 ## Evidence and technical references
 
 The ten-year service history and successful ZJ disc brake conversion are firsthand observations on the author's 1991 Jeep Cherokee XJ. They document the results on one vehicle rather than a guarantee of durability or exact fitment on every XJ.
