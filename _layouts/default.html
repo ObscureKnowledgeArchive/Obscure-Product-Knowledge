@@ -89,6 +89,21 @@
   margin: 0.67em 0;
 }
 
+.archive-footer {
+  position: static;
+  float: none;
+  width: auto;
+  margin: 36px 0 0;
+  padding: 18px 0 0;
+  border-top: 1px solid #ddd;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.archive-footer p {
+  margin: 0 0 8px;
+}
+
 </style>
 
  {% include head-custom.html %}
@@ -126,6 +141,10 @@
     <section>
       {{ content }}
     </section>
+    <footer class="archive-footer">
+      <p>Original content may be copied, shared, reproduced and archived for commercial or noncommercial purposes with attribution to the Obscure Product Knowledge Archive. Third-party materials remain subject to their respective rights.</p>
+      <p><a href="{{ '/content-usage-and-preservation/' | relative_url }}">Content Usage &amp; Preservation Policy</a></p>
+    </footer>
   </div>
 
   <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
