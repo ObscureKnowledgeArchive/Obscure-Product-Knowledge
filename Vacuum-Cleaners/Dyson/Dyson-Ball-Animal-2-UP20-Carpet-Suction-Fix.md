@@ -88,6 +88,31 @@ This creates a very small additional air gap.
 
 Because zip ties are available in different thicknesses, they provide a convenient and reversible method of experimenting with cleaner-head clearance.
 
+### Zip-tie placement on the Dyson UP20 soleplate
+
+Select any photo to see it at full size.
+
+<div class="up20-photos" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:1.25rem;margin:1rem 0 1.5rem">
+  <figure style="margin:0;min-width:0">
+    <a href="/assets/images/dyson/up20-soleplate-overview.webp">
+      <img src="/assets/images/dyson/up20-soleplate-overview.webp" alt="Dyson Ball Animal 2 soleplate with two gray levers along the right edge" width="1152" height="1536" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:6px">
+    </a>
+    <figcaption style="margin-top:.6rem;font-size:.95em;line-height:1.5"><strong>1. Locate the tabs</strong><br>The rear edge is on the right in this photo. Look near each end of that edge, beyond the gray levers.</figcaption>
+  </figure>
+  <figure style="margin:0;min-width:0">
+    <a href="/assets/images/dyson/up20-zip-tie-placement.webp">
+      <img src="/assets/images/dyson/up20-zip-tie-placement.webp" alt="Translucent zip tie looped around the upright tab at the corner of the soleplate" width="1152" height="1536" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:6px">
+    </a>
+    <figcaption style="margin-top:.6rem;font-size:.95em;line-height:1.5"><strong>2. Check the loop</strong><br>The tie wraps around the tab at the corner. Its locking head is at the top of this view.</figcaption>
+  </figure>
+  <figure style="margin:0;min-width:0">
+    <a href="/assets/images/dyson/up20-zip-tie-side-view.webp">
+      <img src="/assets/images/dyson/up20-zip-tie-side-view.webp" alt="Side view of the ribbed zip tie between the projecting tab and the soleplate" width="1152" height="1536" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:6px">
+    </a>
+    <figcaption style="margin-top:.6rem;font-size:.95em;line-height:1.5"><strong>3. Check the fit</strong><br>Seen from the side, the band sits against the plate. Its thickness limits how far the plate can move.</figcaption>
+  </figure>
+</div>
+
 ## Physical Test Results
 
 ### Approximately 2.5 mm Spacer
