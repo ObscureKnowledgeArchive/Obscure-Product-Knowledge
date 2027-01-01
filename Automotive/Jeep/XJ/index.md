@@ -29,6 +29,12 @@ A direct-fit rear axle upgrade using a 1997–2001 Jeep Cherokee XJ donor, with 
 
 [Jeep Cherokee XJ — Dana 35 to Chrysler 8.25 Rear Axle Swap and Upgrade](/automotive/jeep/xj/chrysler-825-axle-swap/)
 
+#### HVAC Blower Motor — Burning Electrical Smell and Hot Fuse
+
+A firsthand 1991 Jeep Cherokee XJ repair documenting a squealing heater fan, electrical burning smell and a blower motor fuse that became hotter at higher fan speeds without blowing. Verified replacement parts: Four Seasons 75089 and 20118.
+
+[1991 Jeep Cherokee XJ — Burning Electrical Smell, Hot Blower Motor Fuse and Squealing Heater Fan](/automotive/jeep/xj/blower-motor-hot-fuse-electrical-smell/)
+
 ## About These Repair Records
 
 Entries in this archive are based primarily on firsthand repair work and physical testing. A documented repair should not be interpreted to mean that every vehicle exhibiting the same symptom has the same underlying fault.

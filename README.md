@@ -45,6 +45,11 @@ A public reference library for obscure, difficult-to-find information about cons
   - Ten years of firsthand operation with 31-inch tires, 4.11 gears and a Powertrax locker
   - Successful rear disc brake conversion using factory Jeep Grand Cherokee ZJ parts
 
+- [1991 Jeep Cherokee XJ — Burning Electrical Smell, Hot Blower Motor Fuse and Squealing Heater Fan](https://obscureproductknowledge.com/automotive/jeep/xj/blower-motor-hot-fuse-electrical-smell/)
+  - Blower motor fuse became hotter at higher fan speeds without blowing
+  - Electrical burning smell and squealing heater fan
+  - Verified repair: Four Seasons **75089** blower motor and **20118** resistor
+
 ### Home Systems
 
 Verified repair information, troubleshooting findings, parts information, and firsthand technical observations for residential mechanical systems and equipment.
