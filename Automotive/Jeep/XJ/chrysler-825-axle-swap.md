@@ -15,7 +15,9 @@ breadcrumbs:
 
 ## Overview
 
-The Chrysler 8.25-inch rear axle assembly from a 1997–2001 Jeep Cherokee XJ is an inexpensive, durable, direct-fit replacement for the factory Dana 35 rear axle.
+**Can you replace the Dana 35 in a Jeep Cherokee XJ with a Chrysler 8.25 rear axle? Yes.** A complete 29-spline Chrysler 8.25 rear axle assembly from a 1997–2001 Jeep Cherokee XJ is an inexpensive, stronger, direct-fit upgrade. The factory leaf spring perches and shock mounts do not require welding or relocation. Verify U-bolt and spring plate fitment, driveshaft length, brake and ABS compatibility, and the front-to-rear gear ratio before installation.
+
+**Firsthand result:** The author has used this axle in a 1991 Jeep Cherokee XJ for approximately ten years with 31-inch tires, 4.11:1 gearing and a Powertrax locker without axle problems. The author also successfully converted its rear drum brakes to discs using factory Jeep Grand Cherokee ZJ components.
 
 The Dana 35 is a known weak point in many Jeep Cherokee XJs, particularly vehicles equipped with larger tires, lower gearing and locking differentials that are regularly used off-road. The author considers the Dana 35 a poor choice for this application.
 
