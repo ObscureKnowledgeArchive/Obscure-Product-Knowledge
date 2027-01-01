@@ -15,7 +15,7 @@ breadcrumbs:
 
 ## Overview
 
-**Why does the blower motor fuse in a Jeep Cherokee XJ get hot without blowing?** An excessively hot HVAC blower fuse, a burning electrical smell near the driver's side dashboard, and a squealing heater fan can indicate a deteriorating blower motor or a high-resistance connection in the blower circuit.
+An excessively hot HVAC blower fuse, a burning electrical smell near the driver's side dashboard, and a squealing heater fan can indicate a deteriorating blower motor or a high-resistance connection in the blower circuit.
 
 In this documented repair on a 1991 Jeep Cherokee XJ, the blower motor fuse never blew, but became hotter as the fan speed was increased. Replacing the blower motor with a Four Seasons **75089** assembly and the blower motor resistor with a Four Seasons **20118** eliminated the observed symptoms.
 
